@@ -1,0 +1,30 @@
+export const ALL_QUESTIONS = [
+  { q: "What is the name of the Stark family's ancestral sword?",            a: 1, opts: ["Ice Breaker", "Ice", "Longclaw", "Needle"] },
+  { q: "Who is known as 'The Mother of Dragons'?",                           a: 2, opts: ["Cersei Lannister", "Sansa Stark", "Daenerys Targaryen", "Melisandre"] },
+  { q: "What castle serves as the seat of House Stark?",                     a: 0, opts: ["Winterfell", "The Eyrie", "Casterly Rock", "Storm's End"] },
+  { q: "Which small council position does Tyrion Lannister briefly hold?",   a: 3, opts: ["Master of Coin", "Master of Whisperers", "Lord Commander", "Hand of the King"] },
+  { q: "Who killed Joffrey Baratheon at the Purple Wedding?",                a: 2, opts: ["Tyrion Lannister", "Sansa Stark", "Olenna Tyrell & Littlefinger", "Cersei Lannister"] },
+  { q: "What is the name of Arya Stark's sword?",                            a: 1, opts: ["Ice", "Needle", "Longclaw", "Dark Sister"] },
+  { q: "What city is known as the 'City of a Hundred Isles'?",               a: 3, opts: ["Pentos", "Meereen", "Braavos", "Pyke"] },
+  { q: "Who is the Three-Eyed Raven before Bran Stark?",                     a: 0, opts: ["Bloodraven (Lord Brynden Rivers)", "Jojen Reed", "Hodor", "Maester Luwin"] },
+  { q: "What creature does Daenerys hatch her dragons from?",                a: 2, opts: ["Ancient cave eggs", "Stone relics", "Petrified dragon eggs", "Wildfire cocoons"] },
+  { q: "Which iron island lord is called 'The Crow's Eye'?",                 a: 1, opts: ["Balon Greyjoy", "Euron Greyjoy", "Theon Greyjoy", "Victarion Greyjoy"] },
+  { q: "What is the name of the prison beneath the Eyrie?",                  a: 3, opts: ["The Black Cells", "The Pit", "The Dungeon", "The Sky Cells"] },
+  { q: "Who trains Arya Stark in Braavos?",                                  a: 0, opts: ["Jaqen H'ghar", "Syrio Forel", "The Waif", "No One"] },
+  { q: "What is the sigil of House Mormont of Bear Island?",                 a: 1, opts: ["A wolf", "A black bear", "A fish", "An eagle"] },
+  { q: "Who speaks 'When you play the game of thrones, you win or you die'?", a: 2, opts: ["Tywin Lannister", "Littlefinger", "Cersei Lannister", "Varys"] },
+  { q: "What does 'Valar Morghulis' mean in High Valyrian?",                 a: 0, opts: ["All men must die", "All men must serve", "Fire and blood", "The night is dark"] },
+  { q: "Who is the Night's Watch Lord Commander before Jon Snow?",           a: 3, opts: ["Benjen Stark", "Qhorin Halfhand", "Jeor Mormont", "Alliser Thorne"] },
+  { q: "What substance can kill White Walkers besides dragonglass?",         a: 1, opts: ["Wildfire", "Valyrian steel", "Dragonglass only", "Poison"] },
+  { q: "Where is the Iron Bank located?",                                    a: 2, opts: ["In the docks", "Underground vaults", "In the city of Braavos", "Pentos"] },
+  { q: "What is the name of Jon Snow's direwolf?",                           a: 0, opts: ["Ghost", "Grey Wind", "Nymeria", "Lady"] },
+  { q: "Which house's words are 'Fire and Blood'?",                          a: 1, opts: ["House Baratheon", "House Targaryen", "House Lannister", "House Stark"] },
+];
+
+export const VERDICTS = [
+  [0,  4,  "Thy knowledge is scant. Mayhaps the ravens forgot to deliver your scrolls."],
+  [5,  8,  "A fair attempt, though the Maesters would not be impressed. Study harder, squire."],
+  [9,  11, "Respectable! The Small Council would grant you an audience."],
+  [12, 13, "Well met! You have the knowledge of a seasoned lord of the realm."],
+  [14, 15, "Remarkable! The Three-Eyed Raven himself bows to your wisdom."],
+];
